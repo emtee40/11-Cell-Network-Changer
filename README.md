@@ -1,6 +1,6 @@
 # 11 Cell Network Changer
 
-Opens the android Phone info menu letting you change your cell network type. You can force your phone to use any network type. You can see information about your phone's sim card and cellular data. This works on Android 11 and newer.
+Opens the android Phone info menu letting you change your cell network type. You can force your phone to use any network type. You can see information about your phone's sim card and cellular data. You can also run a ping test on your phone. This works on Android 11 and newer.
 
 <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" height="53">
 
